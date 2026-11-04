@@ -10,7 +10,7 @@
 <!-- No maximum-scale / user-scalable=no: pinch-to-zoom stays enabled -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NōMA Stays | Serviced apartments in New Cairo and Mohandessin</title>
-<meta name="description" content="Serviced apartments in two Cairo neighbourhoods: 40 in New Cairo and 11 in Mohandessin. Kitchens, free Wi-Fi and free parking. Book direct for the best rate.">
+<meta name="description" content="NōMA serviced apartments across Cairo, now in New Cairo and Mohandessin. A kitchen in every apartment, free Wi-Fi and free parking. Book direct for the best rate.">
 <meta name="theme-color" content="#4a1514">
 <link rel="canonical" href="https://noma-stays.com/">
 <!-- When the Arabic pages go live at their own URLs, add:
@@ -19,7 +19,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NōMA Stays">
 <meta property="og:title" content="NōMA Stays | Serviced apartments in New Cairo and Mohandessin">
-<meta property="og:description" content="Serviced apartments in two Cairo neighbourhoods: 40 in New Cairo and 11 in Mohandessin. Kitchens, free Wi-Fi and free parking. Book direct for the best rate.">
+<meta property="og:description" content="NōMA serviced apartments across Cairo, now in New Cairo and Mohandessin. A kitchen in every apartment, free Wi-Fi and free parking. Book direct for the best rate.">
 <meta property="og:url" content="https://noma-stays.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -164,8 +164,7 @@ p{margin:0 0 1em}
 /* brand cards */
 .brand-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
 .brand-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.brand-card>.photo,.brand-card>.beit-fallback{aspect-ratio:16/10;height:auto;border-radius:0}
-.beit-fallback{background:linear-gradient(135deg,var(--maroon),var(--maroon-2));display:none}
+.brand-card>.photo{aspect-ratio:16/10;height:auto;border-radius:0}
 .brand-body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:6px;flex:1}
 .brand-name{font:500 36px/1 var(--serif);color:var(--maroon)}
 .brand-name .ar-word{font-family:"Amiri",serif;margin-inline-start:6px}
@@ -261,6 +260,9 @@ p{margin:0 0 1em}
 .band .container{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .band h2{font:400 clamp(26px,3vw,36px)/1.15 var(--serif);color:#fff;margin-bottom:6px}
 .band p{margin:0;color:#ead9cc}
+.band-ctas{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.band-link{color:#fff;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.band-link:hover{color:#ead9cc}
 .closing{background:var(--cream);padding:64px 0 36px;text-align:center}
 .tagline{font:italic 400 clamp(26px,3.4vw,38px)/1.2 var(--serif);color:var(--maroon);margin-bottom:12px}
 .about-line{color:var(--muted);margin:0}
@@ -402,7 +404,7 @@ p{margin:0 0 1em}
   "@context": "https://schema.org",
   "@type": "LodgingBusiness",
   "name": "NōMA",
-  "description": "40 serviced apartments in New Cairo: studios and one-bedroom apartments with daily housekeeping, laundry and airport transfers.",
+  "description": "NōMA serviced apartments in New Cairo: studios and one-bedroom apartments, with housekeeping, laundry and airport transfers on request.",
   "url": "https://noma-stays.com/",
   "telephone": "+201011222600",
   "email": "operations@noma-stays.com",
@@ -416,12 +418,12 @@ p{margin:0 0 1em}
   "hasMap": "https://maps.google.com/?cid=15635143835366761898",
   "checkinTime": "14:00",
   "checkoutTime": "12:00",
-  "numberOfRooms": 40,
+  "paymentAccepted": "Credit card, debit card",
   "amenityFeature": [
     {"@type": "LocationFeatureSpecification", "name": "Free parking", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "Free Wi-Fi", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "24-hour reception", "value": true},
-    {"@type": "LocationFeatureSpecification", "name": "Daily housekeeping", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Housekeeping on request", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "Kitchenette", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "Air conditioning", "value": true}
   ]
@@ -432,14 +434,13 @@ p{margin:0 0 1em}
   "@context": "https://schema.org",
   "@type": "LodgingBusiness",
   "name": "NōMA Mohandessin",
-  "description": "11 serviced apartments in Mohandessin, Giza, each with a kitchen. Free Wi-Fi and free on-site parking.",
+  "description": "NōMA serviced apartments in Mohandessin, Giza, each with a kitchen. Free Wi-Fi and free on-site parking.",
   "url": "https://noma-stays.com/mohandessin.html",
   "telephone": "+201011222600",
   "email": "operations@noma-stays.com",
   "address": {"@type": "PostalAddress", "streetAddress": "8 Abou Al Karamat Square", "addressLocality": "Mohandessin, Giza", "addressCountry": "EG"},
   "geo": {"@type": "GeoCoordinates", "latitude": 30.0551506, "longitude": 31.2079251},
   "checkinTime": "14:00",
-  "numberOfRooms": 11,
   "petsAllowed": false
 }
 </script>
@@ -495,7 +496,6 @@ p{margin:0 0 1em}
       <a href="#apartments" data-nav="apartments" data-i18n="nav.newcairo">New Cairo</a>
       <a href="mohandessin.html" data-nav="mohandessin" data-i18n="nav.mohandessin">Mohandessin</a>
       <a href="corporate.html" data-nav="corporate" data-i18n="nav.corporate">Corporate</a>
-      <a href="https://noma-stays.com/beit.html" data-nav="beit" data-i18n="nav.beit">BEIT</a>
       <a href="#contact" data-nav="contact" data-i18n="nav.contact">Contact</a>
     </nav>
     <a class="btn btn-primary btn-sm header-book" href="#book"><span class="long" data-i18n="cta.book">Check rates and book</span><span class="short" data-i18n="cta.bookShort">Book</span></a>
@@ -507,7 +507,6 @@ p{margin:0 0 1em}
     <a href="mohandessin.html" data-i18n="nav.mohandessin">Mohandessin</a>
     <a href="#services" data-i18n="nav.services">Services</a>
     <a href="corporate.html" data-i18n="nav.corporate">Corporate</a>
-    <a href="https://noma-stays.com/beit.html" data-i18n="nav.beit">BEIT</a>
     <a href="#contact" data-i18n="nav.contact">Contact</a>
     <div class="mobile-contact">
       <a href="tel:+201011222600"><svg class="icon"><use href="#i-phone"/></svg><span dir="ltr">+20 101 122 2600</span></a>
@@ -590,44 +589,12 @@ p{margin:0 0 1em}
         <li><strong data-i18n="pol.checkin">Check-in</strong><span data-i18n="pol.checkinVal">From 2:00 pm</span></li>
         <li data-for="noma"><strong data-i18n="pol.checkout">Check-out</strong><span data-i18n="pol.checkoutVal">By 12:00 noon</span></li>
         <li data-for="noma"><strong data-i18n="pol.cancel">Cancellation</strong><span data-i18n="pol.cancelMini">Free until 48 hours before arrival.</span></li>
-        <li data-for="noma"><strong data-i18n="pol.payment">Payment</strong><span data-i18n="pol.payMini">Full payment at check-in. Card, or cash with approval.</span></li>
+        <li data-for="noma"><strong data-i18n="pol.payment">Payment</strong><span data-i18n="pol.payMini2">Full payment at check-in, by card. We are a cashless venue.</span></li>
         <li data-for="mohandessin" hidden><strong data-i18n="pol.cancelPay">Cancellation and payment</strong><span data-i18n="pol.mohMini">Shown before you confirm your booking.</span></li>
         <li class="all" data-for="noma"><a class="link-arrow" href="#policies" data-i18n="pol.all">All policies</a></li>
         <li class="all" data-for="mohandessin" hidden><a class="link-arrow" href="mohandessin.html#policies" data-i18n="pol.allMoh">Mohandessin policies</a></li>
       </ul>
     </form>
-  </div>
-</section>
-
-<!-- ============ BRAND CARDS ============ -->
-<section class="section" id="stays" aria-labelledby="stays-title">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow" data-i18n="stays.eyebrow">Two ways to stay</span>
-      <h2 id="stays-title" data-i18n="stays.title">Choose your stay</h2>
-    </div>
-    <div class="brand-grid">
-      <article class="brand-card">
-        <img class="photo" src="assets/home/noma-card.jpg" loading="lazy" decoding="async" alt="NōMA building with private balconies, New Cairo" style="object-position:center 30%">
-        <div class="brand-body">
-          <h3 class="brand-name">NōMA</h3>
-          <p class="brand-meaning" data-i18n="stays.nomaWhat3">Serviced apartment buildings across Cairo</p>
-          <p class="brand-suits" data-i18n="stays.nomaSuits2">Studios to two-bedroom apartments in New Cairo and Mohandessin, with more buildings to come. Suits business travellers, visiting teams, relocations and longer stays.</p>
-          <p class="from-price" data-i18n-html="stays.nomaFrom2">New Cairo from <strong>$70</strong> per night</p>
-          <a class="btn btn-primary" href="#locations" data-i18n="stays.nomaCta2">See NōMA locations</a>
-        </div>
-      </article>
-      <article class="brand-card">
-        <img class="photo" src="https://noma-stays.com/assets/hero-beit/1.jpg" alt="Arched wooden doorway of a BEIT boutique property" loading="lazy" onerror="this.outerHTML='<div class=&quot;beit-fallback&quot; style=&quot;display:block&quot;></div>'">
-        <div class="brand-body">
-          <h3 class="brand-name">BEIT <span class="ar-word" lang="ar">بيت</span></h3>
-          <p class="brand-meaning" data-i18n="stays.beitMeaning">BEIT (بيت) means "home" in Arabic.</p>
-          <p class="brand-suits"><span data-i18n="stays.beitWhat">Boutique properties, 5 to 12 rooms.</span> <span data-i18n="stays.beitSuits">Suits guests who want a stay that feels like a private home, with Egyptian character and personal hosting.</span></p>
-          <p class="from-price" data-i18n-html="stays.beitSoon"><strong>Coming soon</strong></p>
-          <a class="btn btn-outline" href="https://wa.me/201011222600" data-wa="beit" target="_blank" rel="noopener" data-i18n="stays.beitCta">Ask about BEIT</a>
-        </div>
-      </article>
-    </div>
   </div>
 </section>
 
@@ -644,8 +611,8 @@ p{margin:0 0 1em}
         <img class="photo" src="assets/home/noma-card.jpg" loading="lazy" decoding="async" alt="NōMA New Cairo building with private balconies" style="object-position:center 30%">
         <div class="brand-body">
           <h3 class="brand-name" data-i18n="locs.nc">New Cairo</h3>
-          <p class="brand-meaning" data-i18n="locs.ncWhat">40 apartments · 204 Arabella</p>
-          <p class="brand-suits" data-i18n="locs.ncTxt">Studios and one-bedrooms, minutes from Arabella Plaza, AUC, GUC and the business districts. 24-hour reception and daily housekeeping.</p>
+          <p class="brand-meaning" data-i18n="locs.ncWhat2">204 Arabella, New Cairo</p>
+          <p class="brand-suits" data-i18n="locs.ncTxt2">Studios and one-bedrooms, minutes from Arabella Plaza, AUC, GUC and the business districts. 24-hour reception, with housekeeping on request.</p>
           <div class="loc-actions">
             <a class="btn btn-primary" href="#book" data-property="noma" data-i18n="locs.ncBook">Book New Cairo</a>
             <a class="link-arrow" href="#apartments" data-i18n="locs.ncMore">See the apartments</a>
@@ -656,7 +623,7 @@ p{margin:0 0 1em}
         <div class="loc-cover" data-cb-cover="mohandessin"><span class="loc-cover-txt">NōMA<br>Mohandessin</span><span class="new-tag" data-i18n="locs.new">New</span></div>
         <div class="brand-body">
           <h3 class="brand-name" data-i18n="locs.moh">Mohandessin</h3>
-          <p class="brand-meaning" data-i18n="locs.mohWhat">11 apartments · 8 Abou Al Karamat Square</p>
+          <p class="brand-meaning" data-i18n="locs.mohWhat2">8 Abou Al Karamat Square, Mohandessin</p>
           <p class="brand-suits" data-i18n="locs.mohTxt2">One- and two-bedroom apartments up to 150 m², each with its own kitchen, a short drive from Tahrir Square and the Egyptian Museum. 24-hour front desk and free parking.</p>
           <div class="loc-actions">
             <a class="btn btn-primary" href="#book" data-property="mohandessin" data-i18n="locs.mohBook">Book Mohandessin</a>
@@ -677,13 +644,13 @@ p{margin:0 0 1em}
       <p class="lead" data-i18n="apt.lead2">From studios to two-bedroom apartments. Choose a building to see its apartments.</p>
     </div>
     <div class="loc-tabs" role="tablist" aria-label="Location">
-      <button type="button" role="tab" id="tab-nc" aria-controls="panel-nc" aria-selected="true" data-tab="nc"><span data-i18n="locs.nc">New Cairo</span><small data-i18n="tab.ncSub">40 apartments · Arabella</small></button>
-      <button type="button" role="tab" id="tab-moh" aria-controls="panel-moh" aria-selected="false" tabindex="-1" data-tab="moh"><span data-i18n="locs.moh">Mohandessin</span><small data-i18n="tab.mohSub">11 apartments · New</small></button>
+      <button type="button" role="tab" id="tab-nc" aria-controls="panel-nc" aria-selected="true" data-tab="nc"><span data-i18n="locs.nc">New Cairo</span><small data-i18n="tab.ncSub2">204 Arabella</small></button>
+      <button type="button" role="tab" id="tab-moh" aria-controls="panel-moh" aria-selected="false" tabindex="-1" data-tab="moh"><span data-i18n="locs.moh">Mohandessin</span><small data-i18n="tab.mohSub2">New · Abou Al Karamat</small></button>
     </div>
 
     <!-- New Cairo (Arabella) -->
     <div class="loc-panel" id="panel-nc" role="tabpanel" aria-labelledby="tab-nc">
-      <p class="lead" data-i18n="apt.intro">NōMA is an upscale residence of 40 serviced apartments in New Cairo. Studios and one-bedroom apartments from 30 to 70 m², with twin or double beds, a kitchenette and, in some units, a private balcony. One all-inclusive rate: electricity, water, internet and all utilities are included.</p>
+      <p class="lead" data-i18n="apt.intro2">NōMA New Cairo is an upscale residence of serviced apartments. Studios and one-bedroom apartments from 30 to 70 m², with twin or double beds, a kitchenette and, in some units, a private balcony. One all-inclusive rate: electricity, water, internet and all utilities are included.</p>
       <div class="price-row">
         <span class="price-chip" data-i18n-html="apt.fromNight">From <strong>$70</strong> per night</span>
         <span class="price-chip" data-i18n="apt.monthAsk">Monthly stays: ask us for a rate</span>
@@ -729,7 +696,7 @@ p{margin:0 0 1em}
             <li><span data-i18n="spec.guests">Max guests</span><b>3</b></li>
             <li><span data-i18n="spec.balcony">Balcony</span><b data-i18n="v.terrace">Private terrace</b></li>
           </ul>
-          <p class="type-note"><span data-i18n="apt.accessNote">Two apartments, on the ground floor.</span> <span data-i18n="apt.accessFeatures">Step-free entrance, grab rails and a shower seat, wider doors with room to turn, and a private terrace.</span></p>
+          <p class="type-note"><span data-i18n="apt.accessNote2">On the ground floor.</span> <span data-i18n="apt.accessFeatures">Step-free entrance, grab rails and a shower seat, wider doors with room to turn, and a private terrace.</span></p>
           <a class="btn btn-outline" href="https://wa.me/201011222600" data-wa="access" target="_blank" rel="noopener" data-i18n="cta.askApt">Ask about this apartment</a>
         </div>
       </article>
@@ -780,7 +747,6 @@ p{margin:0 0 1em}
         <h4 data-i18n="am.included">Included in your rate</h4>
         <ul class="checklist">
           <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="am.utilities">Electricity, water, internet and all utilities</span></li>
-          <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="am.housekeeping">Daily housekeeping</span></li>
         </ul>
       </div>
     </div>
@@ -803,7 +769,7 @@ p{margin:0 0 1em}
 
     <!-- Mohandessin (live from Cloudbeds) -->
     <div class="loc-panel" id="panel-moh" role="tabpanel" aria-labelledby="tab-moh" hidden>
-      <p class="lead" data-i18n="m.aptLead2">Eleven furnished apartments, most with two bedrooms, from about 80 to 150 m². Each has a living and dining area and its own kitchen, so you can settle in for a night or a month.</p>
+      <p class="lead" data-i18n="m.aptLead3">Furnished apartments, most with two bedrooms, from about 80 to 150 m². Each has a living and dining area and its own kitchen, so you can settle in for a night or a month.</p>
       <div class="price-row">
         <span class="price-chip" data-i18n="apt.monthAsk">Monthly stays: ask us for a rate</span>
       </div>
@@ -831,11 +797,11 @@ p{margin:0 0 1em}
       <div class="service"><div class="icon-wrap"><svg class="icon"><use href="#i-plane"/></svg></div><div><h3 data-i18n="svc.airport">Airport transfers</h3><p data-i18n-html="svc.airportTxt">Door to door, on request. Ask us for a quote.</p></div></div>
       <div class="service"><div class="icon-wrap"><svg class="icon"><use href="#i-car"/></svg></div><div><h3 data-i18n="svc.cars">Cars and taxis</h3><p data-i18n="svc.carsTxt">Reception can book a car or taxi for you. Uber, Careem and inDrive also work here.</p></div></div>
       <div class="service"><div class="icon-wrap"><svg class="icon"><use href="#i-bell"/></svg></div><div><h3 data-i18n="svc.reception">24-hour reception and security</h3><p data-i18n="svc.receptionTxt">A team on site day and night, with CCTV and controlled access.</p></div></div>
-      <div class="service"><div class="icon-wrap"><svg class="icon"><use href="#i-sparkle"/></svg></div><div><h3 data-i18n="svc.housekeeping">Daily housekeeping</h3><p data-i18n="svc.housekeepingTxt">Included in your rate.</p></div></div>
+      <div class="service"><div class="icon-wrap"><svg class="icon"><use href="#i-sparkle"/></svg></div><div><h3 data-i18n="svc.housekeeping2">Housekeeping on request</h3><p data-i18n="svc.housekeepingTxt2">Cleaning and fresh linen when you ask for it. Not daily, and not included in the rate.</p></div></div>
       <div class="service"><div class="icon-wrap"><svg class="icon"><use href="#i-parking"/></svg></div><div><h3 data-i18n="svc.parking">Free parking</h3><p data-i18n="svc.parkingTxt">Self-parking on site, free for guests.</p></div></div>
       <div class="service"><div class="icon-wrap"><svg class="icon"><use href="#i-luggage"/></svg></div><div><h3 data-i18n="svc.luggage">Luggage storage</h3><p data-i18n="svc.luggageTxt">Free, before check-in and after check-out.</p></div></div>
       <div class="service"><div class="icon-wrap"><svg class="icon"><use href="#i-desk"/></svg></div><div><h3 data-i18n="svc.work">Workspace</h3><p data-i18n="svc.workTxt">A desk and fast Wi-Fi in every apartment, and printing at reception.</p></div></div>
-      <div class="service"><div class="icon-wrap"><svg class="icon"><use href="#i-plus"/></svg></div><div><h3 data-i18n="svc.extras">Extras on request</h3><p data-i18n="svc.extrasTxt">Extra bed or cot, wake-up calls, and late check-out when available.</p></div></div>
+      <div class="service"><div class="icon-wrap"><svg class="icon"><use href="#i-plus"/></svg></div><div><h3 data-i18n="svc.extras">Extras on request</h3><p data-i18n="svc.extrasTxt2">Extra bed $10 per night, cot free of charge, wake-up calls, and late check-out when available.</p></div></div>
     </div>
     <p class="honest" data-i18n="svc.honest">NōMA is a residence, not a hotel. We don't have a restaurant, gym or pool. Arabella Plaza, close by, has cafes and restaurants for every meal.</p>
   </div>
@@ -902,11 +868,14 @@ p{margin:0 0 1em}
     <dl class="policies">
       <div><dt data-i18n="pol.checkinout">Check-in and check-out</dt><dd data-i18n="pol.checkinoutVal">Check-in from 2:00 pm. Check-out by 12:00 noon. Late check-out is sometimes possible; ask reception.</dd></div>
       <div><dt data-i18n="pol.cancel">Cancellation</dt><dd><span data-i18n="pol.cancelVal">Free cancellation up to 48 hours before arrival. Later cancellations and no-shows are charged the first night.</span></dd></div>
-      <div><dt data-i18n="pol.payment">Payment</dt><dd><span data-i18n="pol.payVal">Full payment for the stay is taken at check-in. We accept credit and debit cards. Cash is possible with the approval of the management.</span></dd></div>
-      <div><dt data-i18n="pol.children">Children and extra beds</dt><dd><span data-i18n="pol.childrenVal">Extra beds and cots are available on request.</span></dd></div>
+      <div><dt data-i18n="pol.payment">Payment</dt><dd><span data-i18n="pol.payVal2">Full payment for the stay is taken at check-in. We accept credit and debit cards. We are a cashless venue, so we cannot accept cash.</span></dd></div>
+      <div><dt data-i18n="pol.children">Children and extra beds</dt><dd><span data-i18n="pol.childrenVal2">Extra beds are $10 per night. Cots are free of charge. Both are available on request.</span></dd></div>
       <div><dt data-i18n="pol.smoking">Smoking</dt><dd><span data-i18n="pol.smokingVal">The apartments are non-smoking. You are welcome to smoke on a private balcony or terrace. If your apartment has no balcony, please smoke outside the building.</span></dd></div>
       <div><dt data-i18n="pol.pets">Pets</dt><dd><span data-i18n="pol.petsVal">Pets are not allowed.</span></dd></div>
       <div><dt data-i18n="pol.id">ID</dt><dd><span data-i18n="pol.idVal">Every guest must show valid government ID at check-in: a national ID card for Egyptian guests, or a passport for foreign guests.</span></dd></div>
+      <div><dt data-i18n="pol.marriage">Marriage certificate</dt><dd><span data-i18n="pol.marriageVal">Arab and Egyptian guests staying together as a couple must provide a marriage certificate at check-in.</span></dd></div>
+      <div><dt data-i18n="pol.visitors">Visitors</dt><dd><span data-i18n="pol.visitorsVal">Visitors are not allowed in the rooms.</span></dd></div>
+      <div><dt data-i18n="pol.housekeeping">Housekeeping</dt><dd><span data-i18n="pol.housekeepingVal">Housekeeping is available on request. It is not daily and is not included in the rate.</span></dd></div>
     </dl>
     <p style="margin-top:20px"><a class="btn btn-primary" href="#book" data-i18n="cta.book">Check rates and book</a></p>
   </div>
@@ -955,7 +924,10 @@ p{margin:0 0 1em}
       <h2 id="band-title" data-i18n="band.title">Booking for a team or a relocation?</h2>
       <p data-i18n="band.text">One account manager, one monthly statement and tax-compliant invoices.</p>
     </div>
-    <a class="btn btn-light" href="corporate.html" data-i18n="band.cta">See corporate stays</a>
+    <div class="band-ctas">
+      <a class="btn btn-light" href="corporate.html" data-i18n="band.cta">See corporate stays</a>
+      <a class="band-link" href="assets/corporate/noma-corporate-brochure.pdf" download data-i18n="band.brochure">Download the corporate brochure (PDF)</a>
+    </div>
   </div>
 </section>
 
@@ -1008,7 +980,6 @@ p{margin:0 0 1em}
           <li><a href="#services" data-i18n="nav.services">Services</a></li>
           <li><a href="#policies" data-i18n="footer.policies">Policies</a></li>
           <li><a href="corporate.html" data-i18n="footer.corporate">Stays for teams</a></li>
-          <li><a href="https://noma-stays.com/beit.html" data-i18n="footer.beit">BEIT بيت</a></li>
           <li><a href="https://noma-stays.com/about.html" data-i18n="footer.about">Our story, values &amp; team</a></li>
           <li><a href="https://noma-stays.com/partner.html" data-i18n="footer.partner">Partner with us</a></li>
         </ul>
@@ -1040,42 +1011,42 @@ var EGP='<span class="ph">[EGP ___]</span>';
 /* ---------- Arabic text (English is read from the page itself) ---------- */
 var AR={
 'skip':'انتقل إلى المحتوى',
-'nav.apartments':'الشقق','nav.services':'الخدمات','nav.location':'الموقع','nav.corporate':'للشركات','nav.beit':'بيت','nav.contact':'تواصل معنا',
+'nav.apartments':'الشقق','nav.services':'الخدمات','nav.location':'الموقع','nav.corporate':'للشركات','nav.contact':'تواصل معنا',
 'cta.book':'اعرف الأسعار واحجز','cta.bookShort':'احجز','contact.email':'راسلنا',
 'address.short':'204 أرابيلا، القاهرة الجديدة',
 'hero.title':'شقق فندقية في القاهرة الجديدة، بمعايير الفنادق.',
-'hero.sub':'40 شقة استوديو وشقة بغرفة نوم، من 30 إلى 70 م²، على بُعد دقائق من أرابيلا بلازا والجامعة الأمريكية والجامعة الألمانية. إقامة يومية أو شهرية أو لفريق عملك بالكامل.',
+
 'cta.whatsapp':'راسلنا على واتساب',
 'proof.reception':'استقبال على مدار الساعة','proof.parking':'موقف سيارات مجاني','proof.utilities':'جميع المرافق مشمولة',
-'book.title':'احجز إقامتك','book.property':'العقار','book.optNoma':'نوما · القاهرة الجديدة','book.optBeit':'بيت',
+'book.title':'احجز إقامتك','book.property':'العقار','book.optNoma':'نوما · القاهرة الجديدة',
 'book.checkin':'تسجيل الوصول','book.checkout':'تسجيل المغادرة','book.guests':'عدد الضيوف',
 'book.more':'5 ضيوف أو أكثر؟ تواصل معنا','book.promoToggle':'كود خصم للشركات والوكلاء','book.promo':'كود الخصم',
 'book.direct':'احجز مباشرة: أفضل سعر <span class="ph">[AND THE PERK I WILL CONFIRM]</span>',
 'book.secure':'حجز آمن عبر Cloudbeds',
 'pol.checkin':'تسجيل الوصول','pol.checkinVal':'من الساعة 2:00 ظهرًا','pol.checkout':'تسجيل المغادرة','pol.checkoutVal':'قبل الساعة 12:00 ظهرًا',
 'pol.cancel':'الإلغاء','pol.payment':'الدفع','pol.all':'كل السياسات',
-'stays.eyebrow':'طريقتان للإقامة','stays.title':'اختر إقامتك',
-'stays.nomaWhat':'40 شقة فندقية راقية · القاهرة الجديدة',
-'stays.nomaSuits':'مناسبة لرجال الأعمال والفرق الزائرة والانتقال للعمل والإقامات الطويلة.',
-'stays.nomaFrom':'ابتداءً من <strong>'+EGP+'</strong> لليلة',
-'stays.nomaCta':'شاهد شقق نوما وأسعارها',
-'stays.beitMeaning':'«بيت» تعني "المنزل" بالعربية.',
-'stays.beitWhat':'عقارات بوتيك من 5 إلى 12 غرفة.',
-'stays.beitFrom':'ابتداءً من <strong>'+EGP+'</strong> لليلة',
-'stays.beitCta':'شاهد بيت',
-'apt.eyebrow':'نوما · القاهرة الجديدة','apt.title':'الشقق والأسعار',
-'apt.intro':'نوما إقامة راقية من 40 شقة فندقية في القاهرة الجديدة. استوديوهات وشقق بغرفة نوم من 30 إلى 70 م²، بأسرّة مفردة أو مزدوجة، ومطبخ صغير، وشرفة خاصة في بعض الوحدات. سعر واحد شامل: الكهرباء والمياه والإنترنت وجميع المرافق مشمولة.',
+
+
+
+
+
+
+
+
+
+'apt.title':'الشقق والأسعار',
+
 'apt.fromNight':'ابتداءً من <strong>'+EGP+'</strong> لليلة','apt.fromMonth':'ابتداءً من <strong>'+EGP+'</strong> للشهر',
 'apt.typesTitle':'اختر شقتك','apt.studio':'استوديو','spec.size':'المساحة','spec.beds':'الأسرّة','spec.guests':'الحد الأقصى للضيوف','spec.balcony':'الشرفة',
 'cta.checkRates':'اعرف الأسعار','apt.onebed':'شقة بغرفة نوم','apt.access':'شقة مهيأة لذوي الاحتياجات في الطابق الأرضي',
-'apt.accessNote':'شقة واحدة في الطابق الأرضي.','cta.askApt':'اسأل عن هذه الشقة',
+'cta.askApt':'اسأل عن هذه الشقة',
 'apt.everyTitle':'ما تجده في كل شقة',
 'am.comfort':'الراحة','am.ac':'تكييف للتبريد والتدفئة','am.tv':'تلفزيون 55 بوصة مع قنوات','am.linen':'مفروشات من القطن المصري',
 'am.work':'العمل','am.desk':'مكتب','am.wifi':'إنترنت واي فاي سريع',
 'am.kitchen':'المطبخ الصغير','am.hob':'موقد بشعلتين وميكروويف','am.kettle':'غلاية وثلاجة صغيرة','am.cookware':'أواني طهي وأطباق وكؤوس وأدوات مائدة',
 'am.bath':'الحمام','am.shower':'دش مطري واسع','am.dryer':'مجفف شعر','am.toiletries':'مستلزمات استحمام',
 'am.essentials':'الأساسيات','am.safe':'خزنة داخل الشقة','am.iron':'مكواة ولوح كي','am.water':'زجاجة مياه مجانية',
-'am.included':'مشمول في السعر','am.utilities':'الكهرباء والمياه والإنترنت وجميع المرافق','am.housekeeping':'خدمة تنظيف يومية',
+'am.included':'مشمول في السعر','am.utilities':'الكهرباء والمياه والإنترنت وجميع المرافق',
 'apt.galleryTitle':'معرض الصور','apt.swipe':'اسحب لمشاهدة المزيد',
 'g.exterior':'الواجهة','g.entrance':'المدخل','g.living':'منطقة المعيشة','g.kitchen':'المطبخ الصغير','g.balcony':'الشرفة','g.lobby':'اللوبي',
 'g.courtyard':'جلسة الحديقة','g.bedroom':'غرفة النوم','g.bathroom':'الحمام','g.coffee':'ركن القهوة',
@@ -1086,14 +1057,14 @@ var AR={
 'svc.airport':'التوصيل من وإلى المطار','svc.airportTxt':'من الباب إلى الباب، عند الطلب. ابتداءً من <span class="ph">[EGP ___]</span>.',
 'svc.cars':'السيارات وسيارات الأجرة','svc.carsTxt':'يمكن للاستقبال حجز سيارة أو تاكسي لك. تعمل أيضًا أوبر وكريم وإن درايف هنا.',
 'svc.reception':'استقبال وأمن على مدار الساعة','svc.receptionTxt':'فريق في الموقع ليلًا ونهارًا، مع كاميرات مراقبة ودخول منظّم.',
-'svc.housekeeping':'تنظيف يومي','svc.housekeepingTxt':'مشمول في السعر.',
+
 'svc.parking':'موقف سيارات مجاني','svc.parkingTxt':'موقف ذاتي داخل المبنى، مجاني للنزلاء.',
 'svc.luggage':'حفظ الحقائب','svc.luggageTxt':'مجانًا، قبل تسجيل الوصول وبعد تسجيل المغادرة.',
 'svc.work':'مساحة عمل','svc.workTxt':'مكتب وإنترنت سريع في كل شقة، وطباعة في الاستقبال.',
-'svc.extras':'إضافات عند الطلب','svc.extrasTxt':'سرير إضافي أو سرير أطفال، خدمة الإيقاظ، وتسجيل مغادرة متأخر عند التوفر.',
+'svc.extras':'إضافات عند الطلب',
 'svc.honest':'نوما إقامة سكنية وليست فندقًا. لا يوجد لدينا مطعم أو نادٍ رياضي أو مسبح. وفي أرابيلا بلازا القريبة مقاهٍ ومطاعم لكل الوجبات.',
 'rev.eyebrow':'آراء الضيوف','rev.title':'ماذا يقول ضيوفنا',
-'rev.summary':'التقييم <span class="ph">[SCORE]</span> على <span class="ph">[PLATFORM]</span> من <span class="ph">[NUMBER OF REVIEWS]</span> تقييم.',
+
 'loc.eyebrow':'الموقع','loc.title':'أين تجدنا',
 'address.full':'204 أرابيلا، القاهرة الجديدة، مصر',
 'loc.lead':'في قلب القاهرة الجديدة، بالقرب من مناطق الأعمال والجامعات والمستشفيات.',
@@ -1106,7 +1077,7 @@ var AR={
 'loc.airport':'مطار القاهرة الدولي','cta.directions':'احصل على الاتجاهات',
 'pol.eyebrow':'معلومات مفيدة','pol.title':'السياسات',
 'pol.checkinout':'تسجيل الوصول والمغادرة','pol.checkinoutVal':'تسجيل الوصول من الساعة 2:00 ظهرًا. تسجيل المغادرة قبل 12:00 ظهرًا. المغادرة المتأخرة ممكنة أحيانًا؛ اسأل الاستقبال.',
-'pol.children':'الأطفال والأسرّة الإضافية','pol.childrenVal':'الأسرّة الإضافية وأسرّة الأطفال متاحة عند الطلب.',
+'pol.children':'الأطفال والأسرّة الإضافية',
 'pol.smoking':'التدخين','pol.pets':'الحيوانات الأليفة','pol.id':'إثبات الهوية',
 'contact.eyebrow':'تواصل معنا','contact.title':'إقامة لشهر أو أكثر، أو قادمون كمجموعة؟',
 'contact.lead':'أرسل لنا مواعيدك وسنعود إليك بسعر مناسب.',
@@ -1115,35 +1086,35 @@ var AR={
 'contact.direct':'أو تواصل معنا مباشرة','contact.call':'اتصال','contact.emailLabel':'البريد الإلكتروني',
 'band.title':'تحجز لفريق عمل أو لانتقال وظيفي؟','band.text':'مدير حساب واحد، وكشف حساب شهري واحد، وفواتير ضريبية معتمدة.','band.cta':'اطّلع على إقامات الشركات',
 'tagline':'تأتي ضيفًا، وتغادر واحدًا منا.',
-'about.line':'تُدار نوما بواسطة HAAM Management وافتُتحت في يونيو 2026.',
+
 'partner.teaser':'تملك مبنى أو فيلا ذات إمكانات؟','footer.partner':'كن شريكًا معنا',
-'footer.blurb':'شقق فندقية في القاهرة الجديدة، بمعايير الفنادق.',
+
 'footer.visit':'زورونا','footer.times':'تسجيل الوصول من 2:00 ظهرًا · المغادرة قبل 12:00 ظهرًا','footer.contact':'تواصل','footer.explore':'استكشف',
-'footer.policies':'السياسات','footer.corporate':'إقامات للفرق','footer.beit':'بيت','footer.about':'قصتنا وقيمنا وفريقنا','pol.payMini':'الدفع كاملًا عند الوصول. بطاقة، أو نقدًا بموافقة الإدارة.',
-'pol.payVal':'يُسدَّد كامل مبلغ الإقامة عند تسجيل الوصول. نقبل بطاقات الائتمان والخصم. والدفع النقدي ممكن بموافقة الإدارة.',
+'footer.policies':'السياسات','footer.corporate':'إقامات للفرق','footer.about':'قصتنا وقيمنا وفريقنا',
+
 'pol.idVal':'يجب على كل ضيف إبراز هوية رسمية سارية عند الوصول: بطاقة الرقم القومي للمصريين، أو جواز السفر للأجانب.',
-'stays.beitSuits':'مناسب لمن يبحث عن إقامة بإحساس المنزل الخاص، وطابع مصري، واستضافة شخصية.',
+
 'footer.operator':'تديرها HAAM Management'
 };
 
 Object.assign(AR,{
-'proof.score':'9.7/10 على Booking.com',
+
 'book.direct':'احجز مباشرة واحصل على أفضل سعر.',
 'pol.cancelMini':'مجانًا حتى 48 ساعة قبل الوصول.',
 'pol.cancelVal':'إلغاء مجاني حتى 48 ساعة قبل موعد الوصول. الإلغاء المتأخر وعدم الحضور يُحاسَب عليهما بليلة واحدة.',
-'stays.beitSoon':'<strong>قريبًا</strong>','stays.beitCta':'اسأل عن بيت',
-'stays.nomaFrom':'ابتداءً من <strong>70 دولارًا</strong> لليلة','apt.fromNight':'ابتداءً من <strong>70 دولارًا</strong> لليلة',
+
+'apt.fromNight':'ابتداءً من <strong>70 دولارًا</strong> لليلة',
 'apt.monthAsk':'الإقامة الشهرية: اسألنا عن السعر',
 'svc.airportTxt':'من الباب إلى الباب، عند الطلب. اسألنا عن السعر.',
 'apt.studioNote':'ديلوكس كينج، وستوديو أبارتمنت، واستوديوهات بشرفة أو تراس.',
 'apt.onebedNote':'شقق بغرفة نوم: ديلوكس وعادية وسوبيريور. العادية والسوبيريور بها شرفة.',
-'apt.access':'شقق مهيأة لذوي الاحتياجات في الطابق الأرضي','apt.accessNote':'شقتان في الطابق الأرضي.',
+'apt.access':'شقق مهيأة لذوي الاحتياجات في الطابق الأرضي',
 'apt.accessFeatures':'مدخل بلا درجات، ومقابض دعم ومقعد استحمام، وأبواب أوسع بمساحة للدوران، وتراس خاص.',
 'v.double':'مزدوج','v.doubleTwin':'مزدوج أو مفرد','v.someStudios':'في بعض الاستوديوهات','v.someApts':'في بعض الشقق','v.terrace':'تراس خاص',
 'svc.coffeeTxt':'إسبريسو وفلات وايت وكابتشينو ومشروبات مثلجة، ابتداءً من 60 جنيهًا. اطلبها من الاستقبال أو واتساب ونوصلها إلى شقتك.',
 'loc.t3':'3 دقائق بالسيارة','loc.t20':'حوالي 20 دقيقة',
 'svc.honest':'نوما إقامة سكنية وليست فندقًا. لا يوجد لدينا مطعم أو نادٍ رياضي أو مسبح. وفي أرابيلا بلازا القريبة مقاهٍ ومطاعم لكل الوجبات.',
-'rev.summary':'التقييم 9.7 من 10 على Booking.com من 53 تقييمًا.',
+
 'pol.smokingVal':'الشقق خالية من التدخين. يمكنك التدخين في الشرفة أو التراس الخاص. وإن لم تكن في شقتك شرفة، فنرجو التدخين خارج المبنى.',
 'pol.petsVal':'الحيوانات الأليفة غير مسموح بها.',
 'form.reply':'نرد خلال ساعة واحدة.'
@@ -1153,39 +1124,62 @@ Object.assign(AR,{
 'nav.locations':'مواقعنا','nav.newcairo':'القاهرة الجديدة','nav.mohandessin':'المهندسين',
 'hero.locs':'القاهرة الجديدة · المهندسين',
 'hero.title':'شقق فندقية في القاهرة، بمعايير الفنادق.',
-'hero.sub':'مبنيان من نوما: 40 شقة في القاهرة الجديدة على بُعد دقائق من الجامعة الأمريكية والجامعة الألمانية، و11 شقة في المهندسين على مسافة قصيرة بالسيارة من ميدان التحرير. إقامة يومية أو شهرية أو لفريق عملك بالكامل.',
+
 'proof.g':'تقييم مرتفع على Google','proof.kitchen':'مطبخ في كل شقة','proof.wifi':'واي فاي مجاني',
 'book.optMoh':'نوما · المهندسين',
 'pol.cancelPay':'الإلغاء والدفع','pol.mohMini':'تظهر الشروط قبل تأكيد الحجز.','pol.allMoh':'سياسات المهندسين',
-'locs.eyebrow':'مواقعنا','locs.title':'مبنيان من نوما، في جانبين من القاهرة',
-'locs.lead':'نفس ترحيب نوما في المبنيين. اختر الحي الذي يناسب رحلتك.',
-'locs.nc':'القاهرة الجديدة','locs.ncWhat':'40 شقة · 204 أرابيلا',
-'locs.ncTxt':'استوديوهات وشقق بغرفة نوم، على بُعد دقائق من أرابيلا بلازا والجامعة الأمريكية والجامعة الألمانية ومناطق الأعمال. استقبال على مدار الساعة وتنظيف يومي.',
+'locs.eyebrow':'مواقعنا',
+
+'locs.nc':'القاهرة الجديدة',
+
 'locs.ncBook':'احجز في القاهرة الجديدة','locs.ncMore':'شاهد الشقق',
-'locs.new':'جديد','locs.moh':'المهندسين','locs.mohWhat':'11 شقة · 8 ميدان أبو الكرامات',
-'locs.mohTxt':'في قلب القاهرة، على مسافة قصيرة بالسيارة من ميدان التحرير والمتحف المصري. مطبخ في كل شقة، وواي فاي وموقف سيارات مجانًا.',
+'locs.new':'جديد','locs.moh':'المهندسين',
+
 'locs.mohBook':'احجز في المهندسين','locs.mohTxt2':'شقق بغرفة أو غرفتي نوم بمساحة تصل إلى 150 م²، لكل منها مطبخ خاص، على مسافة قصيرة بالسيارة من ميدان التحرير والمتحف المصري. استقبال على مدار الساعة وموقف سيارات مجاني.','locs.mohMore':'تعرّف على المبنى',
-'stays.nomaWhat2':'51 شقة فندقية · القاهرة الجديدة والمهندسين',
-'stays.nomaFrom2':'القاهرة الجديدة ابتداءً من <strong>70 دولارًا</strong> لليلة','stays.nomaCta2':'شاهد مواقع نوما',
+
+
 'svc.eyebrow2':'الخدمات · القاهرة الجديدة','rev.eyebrow2':'آراء الضيوف · القاهرة الجديدة','loc.eyebrow2':'الموقع · القاهرة الجديدة',
 'loc.other':'تقيم في المهندسين؟ <a class="link-arrow" href="mohandessin.html#location">شاهد موقع المهندسين</a>',
 'pol.forNC':'خاصة بنوما القاهرة الجديدة. سياسات المهندسين في <a class="link-arrow" href="mohandessin.html#policies">صفحتها</a>.',
-'about.line2':'تُدار نوما بواسطة HAAM Management. افتُتحت نوما القاهرة الجديدة في يونيو 2026، ونوما المهندسين هي أحدث مبانينا.',
-'footer.blurb2':'شقق فندقية في القاهرة الجديدة والمهندسين، بمعايير الفنادق.',
+
+
 'address.moh':'8 ميدان أبو الكرامات، المهندسين، الجيزة','footer.checkin':'تسجيل الوصول من 2:00 ظهرًا',
 'footer.nc':'نوما القاهرة الجديدة','footer.moh':'نوما المهندسين',
-'apt.eyebrow2':'شقق نوما','tab.ncSub':'40 شقة · أرابيلا','tab.mohSub':'11 شقة · جديد',
-'m.aptLead2':'إحدى عشرة شقة مفروشة، معظمها بغرفتي نوم، بمساحات من نحو 80 إلى 150 م². في كل شقة منطقة معيشة وطعام ومطبخ خاص، لتستقر فيها لليلة أو لشهر.',
+'apt.eyebrow2':'شقق نوما',
+
 'm.fallback':'شاهد كل الشقق وصورها وأسعار اليوم في نافذة الحجز.','m.fallbackCta':'شاهد الشقق والأسعار',
 'm.mohPage':'كل ما يخص نوما المهندسين',
 'hero.sub3':'استوديوهات وشقق بغرفتي نوم في مباني نوما في أنحاء القاهرة، الآن في القاهرة الجديدة والمهندسين، ومبانٍ أخرى في الطريق. إقامة يومية أو شهرية أو لفريق عملك بالكامل.',
 'locs.title2':'نوما في أنحاء القاهرة',
 'locs.lead2':'لكل مبنى حيّه وطابعه، مع نفس ترحيب نوما. اختر ما يناسب رحلتك. ومبانٍ أخرى في الطريق.',
-'stays.nomaWhat3':'مبانٍ للشقق الفندقية في أنحاء القاهرة',
-'stays.nomaSuits2':'استوديوهات وشقق بغرفتي نوم في القاهرة الجديدة والمهندسين، ومبانٍ أخرى قادمة. مناسبة لرجال الأعمال والفرق الزائرة والانتقال للعمل والإقامات الطويلة.',
+
+
 'apt.lead2':'من الاستوديو إلى الشقة بغرفتي نوم. اختر المبنى لتشاهد شققه.',
 'about.line3':'تُدار نوما بواسطة HAAM Management. افتُتح أول مبانينا في القاهرة الجديدة في يونيو 2026، ثم المهندسين، والمزيد قادم.',
 'footer.blurb3':'شقق فندقية في أنحاء القاهرة، بمعايير الفنادق.'
+});
+Object.assign(AR,{
+'pol.payMini2':'الدفع كاملًا عند الوصول، بالبطاقة. نحن مكان لا يتعامل بالنقد.',
+'locs.ncWhat2':'204 أرابيلا، القاهرة الجديدة',
+'locs.ncTxt2':'استوديوهات وشقق بغرفة نوم، على بُعد دقائق من أرابيلا بلازا والجامعة الأمريكية والجامعة الألمانية ومناطق الأعمال. استقبال على مدار الساعة، وتنظيف عند الطلب.',
+'locs.mohWhat2':'8 ميدان أبو الكرامات، المهندسين',
+'tab.ncSub2':'204 أرابيلا',
+'tab.mohSub2':'جديد · أبو الكرامات',
+'apt.intro2':'نوما القاهرة الجديدة إقامة راقية من الشقق الفندقية. استوديوهات وشقق بغرفة نوم من 30 إلى 70 م²، بأسرّة مفردة أو مزدوجة، ومطبخ صغير، وشرفة خاصة في بعض الوحدات. سعر واحد شامل: الكهرباء والمياه والإنترنت وجميع المرافق مشمولة.',
+'apt.accessNote2':'في الطابق الأرضي.',
+'m.aptLead3':'شقق مفروشة، معظمها بغرفتي نوم، بمساحات من نحو 80 إلى 150 م². في كل شقة منطقة معيشة وطعام ومطبخ خاص، لتستقر فيها لليلة أو لشهر.',
+'svc.housekeeping2':'تنظيف عند الطلب',
+'svc.housekeepingTxt2':'تنظيف ومفروشات نظيفة عندما تطلبها. ليس يوميًا، وغير مشمول في السعر.',
+'svc.extrasTxt2':'سرير إضافي بـ10 دولارات لليلة، وسرير أطفال مجانًا، وخدمة الإيقاظ، وتسجيل مغادرة متأخر عند التوفر.',
+'pol.payVal2':'يُسدَّد كامل مبلغ الإقامة عند تسجيل الوصول. نقبل بطاقات الائتمان والخصم. نحن مكان لا يتعامل بالنقد، لذا لا نقبل الدفع نقدًا.',
+'pol.childrenVal2':'السرير الإضافي بـ10 دولارات لليلة، وسرير الأطفال مجانًا. كلاهما متاح عند الطلب.',
+'pol.marriage':'وثيقة الزواج',
+'pol.marriageVal':'يجب على الضيوف العرب والمصريين المقيمين معًا كزوجين تقديم وثيقة الزواج عند تسجيل الوصول.',
+'pol.visitors':'الزوار',
+'pol.visitorsVal':'لا يُسمح بدخول الزوار إلى الغرف.',
+'pol.housekeeping':'التنظيف',
+'pol.housekeepingVal':'خدمة التنظيف متاحة عند الطلب. ليست يومية وغير مشمولة في السعر.',
+'band.brochure':'حمّل كتيّب الشركات (PDF)'
 });
 var $=function(s,r){return (r||document).querySelector(s)};
 var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
@@ -1224,7 +1218,7 @@ if(tog&&mnav){
 /* WhatsApp links */
 function waUrl(text){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(text)}
 $$('[data-wa]').forEach(function(a){
-  var k=a.getAttribute('data-wa');var t=k==='access'?"Hi, I'd like to ask about the accessible apartments at NōMA.":k==='beit'?"Hi, I'd like to ask about BEIT.":k==='moh'?"Hi, I'd like to ask about NōMA Mohandessin.":"Hi, I'd like to ask about NōMA.";
+  var k=a.getAttribute('data-wa');var t=k==='access'?"Hi, I'd like to ask about the accessible apartments at NōMA.":k==='moh'?"Hi, I'd like to ask about NōMA Mohandessin.":"Hi, I'd like to ask about NōMA.";
   a.href=waUrl(t);
 });
 
@@ -1252,7 +1246,6 @@ if(bf)bf.addEventListener('submit',function(e){
   e.preventDefault();
   var prop=$('#bk-property').value,ci=$('#bk-in').value,co=$('#bk-out').value,g=$('#bk-guests').value,promo=($('#bk-promo').value||'').trim();
   bn.className='form-note';bn.textContent='';
-  if(prop==='beit'){window.open('https://noma-stays.com/beit.html','_blank','noopener');return}
   if(!ci||!co||co<=ci){
     bn.textContent=document.documentElement.lang==='ar'?'اختر تاريخ الوصول وتاريخ المغادرة (بعد تاريخ الوصول).':'Please choose a check-in date and a later check-out date.';
     return;
