@@ -484,7 +484,6 @@ p{margin:0 0 1em}
     <a class="hero-address" href="#location"><svg class="icon"><use href="#i-pin"/></svg><span data-i18n="m.addrShort">8 Abou Al Karamat Square, Mohandessin</span></a>
     <p class="hero-brand"><img src="https://noma-stays.com/assets/noma-wordmark-cream.png" alt="NōMA" width="91" height="28" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo-text',textContent:'NōMA',style:'color:#f6ede2;font-size:26px'}))"><span data-i18n="m.brandLoc">Mohandessin</span></p>
     <h1 id="hero-title" data-i18n="m.title">Serviced apartments in the heart of Cairo.</h1>
-    <p class="hero-sub" data-i18n="m.sub3">One- and two-bedroom apartments, up to 150 m², each with its own kitchen. About six minutes by car from Tahrir Square and the Egyptian Museum, with a 24-hour front desk and free parking.</p>
     <div class="hero-ctas">
       <a class="btn btn-light" href="#book" data-i18n="cta.book">Check rates and book</a>
       <a class="btn btn-outline-light" href="https://wa.me/201011222600" data-wa="moh" target="_blank" rel="noopener"><svg class="icon fill"><use href="#i-wa"/></svg><span data-i18n="cta.whatsapp">WhatsApp us</span></a>
@@ -533,24 +532,7 @@ p{margin:0 0 1em}
           <button type="submit" class="btn btn-primary btn-block" data-i18n="cta.book">Check rates and book</button>
         </div>
       </div>
-      <div class="booking-meta">
-        <a href="#contact" data-i18n="book.more">5 or more? Contact us</a>
-        <button type="button" class="promo-toggle" aria-expanded="false" aria-controls="promo-field" data-i18n="book.promoToggle">Promo code for companies and agents</button>
-      </div>
-      <div class="field promo-field" id="promo-field">
-        <label for="bk-promo" data-i18n="book.promo">Promo code</label>
-        <input type="text" id="bk-promo" name="promo" autocomplete="off" autocapitalize="characters">
-      </div>
       <div class="form-note" id="booking-note" role="status" aria-live="polite"></div>
-      <p class="book-direct" data-i18n-html="book.direct">Book direct for our best rate.</p>
-      <p class="secure"><svg class="icon"><use href="#i-lock"/></svg><span data-i18n="book.secure">Secure booking through Cloudbeds</span></p>
-      <ul class="policy-mini" aria-label="Key policies">
-        <li><strong data-i18n="pol.checkin">Check-in</strong><span data-i18n="pol.checkinVal">From 2:00 pm</span></li>
-        <li data-for="mohandessin"><strong data-i18n="m.age">Minimum age</strong><span data-i18n="m.ageVal">21 to check in</span></li>
-        <li data-for="mohandessin"><strong data-i18n="pol.cancelPay">Cancellation and payment</strong><span data-i18n="pol.mohMini">Shown before you confirm your booking.</span></li>
-        <li class="all" data-for="mohandessin"><a class="link-arrow" href="#policies" data-i18n="pol.all">All policies</a></li>
-        <li class="all" data-for="noma" hidden><a class="link-arrow" href="index.html#policies" data-i18n="m.ncPolicies">New Cairo policies</a></li>
-      </ul>
     </form>
   </div>
 </section>
@@ -984,7 +966,7 @@ var today=new Date(),tmr=new Date(today.getTime()+864e5);
 var bf=$('#booking-form'),bn=$('#booking-note');
 if(bf)bf.addEventListener('submit',function(e){
   e.preventDefault();
-  var prop=$('#bk-property').value,ci=$('#bk-in').value,co=$('#bk-out').value,g=$('#bk-guests').value,promo=($('#bk-promo').value||'').trim();
+  var prop=$('#bk-property').value,ci=$('#bk-in').value,co=$('#bk-out').value,g=$('#bk-guests').value,promo=(($('#bk-promo')||{}).value||'').trim();
   bn.className='form-note';bn.textContent='';
   if(!ci||!co||co<=ci){
     bn.textContent=document.documentElement.lang==='ar'?'اختر تاريخ الوصول وتاريخ المغادرة (بعد تاريخ الوصول).':'Please choose a check-in date and a later check-out date.';
