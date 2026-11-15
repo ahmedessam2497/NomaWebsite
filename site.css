@@ -298,17 +298,6 @@ h1, h2, h3 { font-family: var(--heading-font); }
 }
 
 /* ============================================================
-   Ō cursor — site-wide (injected by chrome.js on every page)
-   A ring with a macron bar, blended over the content.
-   ============================================================ */
-#o-cursor { position: fixed; z-index: 999; width: 34px; height: 38px; pointer-events: none; opacity: 0; transition: opacity .25s, transform .25s var(--ease-out); transform: translate(-50%, -46%); mix-blend-mode: difference; }
-#o-cursor .ring { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 28px; height: 28px; border: 1.6px solid #fff; border-radius: 50%; }
-#o-cursor .bar { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 14px; height: 3px; background: #fff; }
-body.o-cursor-on #o-cursor { opacity: 1; }
-#o-cursor.lift { transform: translate(-50%, -46%) scale(1.5); }
-@media (hover: none), (pointer: coarse) { #o-cursor { display: none; } }
-
-/* ============================================================
    Property gallery + room types (beefed-up property cards)
    ============================================================ */
 .prop-gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 10px; margin: 22px 0 6px; }

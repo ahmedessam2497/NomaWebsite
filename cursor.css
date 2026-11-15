@@ -1,0 +1,24 @@
+/* ============================================================
+   NōMA cursor — the Ō logo replaces the mouse pointer.
+   Maroon Ō (cream edge) everywhere; inverted cream Ō on anything
+   clickable. Text fields keep the normal typing cursor.
+   Desktop / mouse only — phones and tablets are unaffected.
+   Images: assets/cursor/ (made from assets/noma-o-maroon.png).
+   ============================================================ */
+@media (hover: hover) and (pointer: fine) {
+  html, body, * {
+    cursor: url("assets/cursor/noma-cursor.png") 16 19, auto !important;
+    cursor: -webkit-image-set(url("assets/cursor/noma-cursor.png") 1x, url("assets/cursor/noma-cursor@2x.png") 2x) 16 19, auto !important;
+    cursor: image-set(url("assets/cursor/noma-cursor.png") 1x, url("assets/cursor/noma-cursor@2x.png") 2x) 16 19, auto !important;
+  }
+  :is(a[href], button, [role="button"], select, label, summary, input[type="submit"], input[type="button"], input[type="checkbox"], input[type="radio"],
+      .btn, .back-link, .pay-chip, .g, .rt, .lb-thumb, .cb-photos, cb-book-now-button),
+  :is(a[href], button, [role="button"], label, summary, .btn, .back-link, .pay-chip, .g, .rt, .lb-thumb, .cb-photos, cb-book-now-button) * {
+    cursor: url("assets/cursor/noma-cursor-hover.png") 16 19, pointer !important;
+    cursor: -webkit-image-set(url("assets/cursor/noma-cursor-hover.png") 1x, url("assets/cursor/noma-cursor-hover@2x.png") 2x) 16 19, pointer !important;
+    cursor: image-set(url("assets/cursor/noma-cursor-hover.png") 1x, url("assets/cursor/noma-cursor-hover@2x.png") 2x) 16 19, pointer !important;
+  }
+  input:not([type="submit"]):not([type="button"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="date"]),
+  textarea, [contenteditable="true"] { cursor: text !important; }
+  .rt.rt-empty, :disabled, [aria-disabled="true"] { cursor: not-allowed !important; }
+}

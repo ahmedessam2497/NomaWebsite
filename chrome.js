@@ -160,22 +160,7 @@
 
   if (window.lucide) window.lucide.createIcons();
 
-  /* Ō cursor */
-  (function () {
-    if (window.matchMedia('(hover: none)').matches || window.matchMedia('(pointer: coarse)').matches) return;
-    if (document.getElementById('o-cursor')) return;
-    var c = document.createElement('div');
-    c.id = 'o-cursor';
-    c.innerHTML = '<span class="bar"></span><span class="ring"></span>';
-    document.body.appendChild(c);
-    document.addEventListener('mousemove', function (e) {
-      document.body.classList.add('o-cursor-on');
-      c.style.left = e.clientX + 'px';
-      c.style.top = e.clientY + 'px';
-      c.classList.toggle('lift', !!e.target.closest('a, button, select, input, textarea, [role="button"], label, .g, .rt'));
-    });
-    document.addEventListener('mouseleave', function () { document.body.classList.remove('o-cursor-on'); });
-  })();
+  /* Ō cursor: now a real CSS cursor (cursor.css) */
 
   /* Photo lightbox + live Cloudbeds photos */
   (function () {
