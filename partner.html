@@ -37,6 +37,7 @@
   .profile p { margin: 0; font-size: var(--text-sm); line-height: var(--leading-relaxed); }
 </style>
 <link rel="stylesheet" href="cursor.css">
+<script src="leads-client.js" defer></script>
 </head>
 <body data-page="partner">
 
@@ -100,8 +101,8 @@
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script src="chrome.js"></script>
   <script>
-  /* Partner form: saves the lead to the "NōMA Website Leads" Google Sheet (Partner tab) through the
-     Google Apps Script web app, which also emails the team (see WAITLIST_SETUP.md).
+  /* Partner form: sendLead() (leads-client.js) saves the lead on our own server first (/api/lead), then it goes
+     to the "Website Leads (NoMA + Beit)" Google Sheet, NoMA tab, and is emailed to the team (see LEADS_BACKUP.md).
      If saving fails, the visitor's email app opens with the details filled in, so no lead is lost. */
   (function () {
     var f = document.getElementById('partner-form');
@@ -124,7 +125,7 @@
         st.textContent = 'Please send the email that just opened, or write to ' + TO + '.';
         btn.disabled = false;
       }
-      fetch(LEADS_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) })
+      (window.sendLead ? sendLead(d) : fetch(LEADS_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) }))
         .then(done).catch(fallback);
     });
   })();

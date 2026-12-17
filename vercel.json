@@ -11,5 +11,11 @@
       "permanent": true
     }
   ],
-  "cleanUrls": true
+  "cleanUrls": true,
+  "crons": [
+    {
+      "path": "/api/lead?action=sync",
+      "schedule": "0 4 * * *"
+    }
+  ]
 }

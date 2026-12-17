@@ -419,7 +419,7 @@
     if (!data.email) return;
     var btn = form.querySelector('.wl-submit'); btn.disabled = true;
     statusEl.className = 'wl-status'; statusEl.textContent = 'Sending…';
-    fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) })
+    (window.sendLead ? sendLead(data) : fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) }))
       .then(function () { return { ok: true }; })
       .then(function (res) {
         if (res && res.ok) {

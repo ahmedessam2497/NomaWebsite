@@ -1,0 +1,16 @@
+# Every 15 minutes: re-send any website lead (NōMA or Beit) that is saved on our server
+# but has not reached the Google Sheet yet. Does nothing when everything is already in the sheet.
+name: Lead sync
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: |
+          curl -fsSL --max-time 30 "https://noma-stays.com/api/lead?action=sync" || true
+          echo
+          curl -fsSL --max-time 30 "https://www.beiteg.com/api/lead?action=sync" || true

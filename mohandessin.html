@@ -407,6 +407,7 @@ p{margin:0 0 1em}
 }
 </script>
 <link rel="stylesheet" href="cursor.css">
+<script src="leads-client.js" defer></script>
 </head>
 <body data-page="mohandessin">
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -1008,6 +1009,8 @@ if(ef)ef.addEventListener('submit',function(e){
     'Check-in: '+f('eq-in'),'Check-out: '+f('eq-out'),'Guests: '+f('eq-guests'),document.getElementById('eq-units')&&f('eq-units')?'Units: '+f('eq-units'):'',f('eq-msg')?'Message: '+f('eq-msg'):''].filter(Boolean).join('\n');
   note.className='form-note ok';
   note.textContent=document.documentElement.lang==='ar'?'سيفتح واتساب برسالة جاهزة، اضغط إرسال.':'WhatsApp will open with your enquiry ready to send. Press send there.';
+  var g=function(id){var el=document.getElementById(id);return el?(el.value||'').trim():''};
+  if(window.sendLead)sendLead({site:'noma',type:'enquiry',kind:ef.getAttribute('data-type')||'Long stay / group enquiry',name:g('eq-name'),company:g('eq-company'),email:g('eq-email'),phone:g('eq-phone'),location:g('eq-loc'),checkin:g('eq-in'),checkout:g('eq-out'),guests:g('eq-guests'),units:g('eq-units'),message:g('eq-msg'),source:location.pathname}).catch(function(){});
   window.open(waUrl(msg),'_blank','noopener');
 });
 })();
