@@ -85,12 +85,13 @@
       </div>
       <div class="prop-cta">
         <span class="eyebrow">Let's talk!</span>
-        <form onsubmit="event.preventDefault();this.innerHTML='<strong>✓ Thank you — we\'ll be in touch within 2 business days.</strong>'" style="display:flex;flex-direction:column;gap:14px">
-          <div class="field-group"><label>Name</label><input required /></div>
-          <div class="field-group"><label>Email</label><input type="email" required /></div>
-          <div class="field-group"><label>Phone</label><input /></div>
-          <div class="field-group"><label>Property location &amp; size</label><textarea rows="3" placeholder="e.g. 30-room building in Maadi"></textarea></div>
+        <form id="partner-form" style="display:flex;flex-direction:column;gap:14px">
+          <div class="field-group"><label for="pf-name">Name</label><input id="pf-name" name="name" autocomplete="name" required /></div>
+          <div class="field-group"><label for="pf-email">Email</label><input id="pf-email" name="email" type="email" autocomplete="email" required /></div>
+          <div class="field-group"><label for="pf-phone">Phone</label><input id="pf-phone" name="phone" type="tel" autocomplete="tel" /></div>
+          <div class="field-group"><label for="pf-note">Property location &amp; size</label><textarea id="pf-note" name="note" rows="3" maxlength="600" placeholder="e.g. 30-room building in Maadi"></textarea></div>
           <button class="btn btn-primary" type="submit">Tell us about it</button>
+          <p class="pf-status" role="status" style="margin:0;font-size:14px"></p>
         </form>
       </div>
     </div>
@@ -98,5 +99,35 @@
 
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script src="chrome.js"></script>
+  <script>
+  /* Partner form: saves the lead to the "NōMA Website Leads" Google Sheet (Partner tab) through the
+     Google Apps Script web app, which also emails the team (see WAITLIST_SETUP.md).
+     If saving fails, the visitor's email app opens with the details filled in, so no lead is lost. */
+  (function () {
+    var f = document.getElementById('partner-form');
+    if (!f) return;
+    var TO = 'operations@noma-stays.com';
+    var LEADS_URL = 'https://script.google.com/macros/s/AKfycbzESMhQ1vNglbmAJ-1n6ceP4XBpuvlqz-XAkINKVxLD7nWz4gu6zBiscXG0MgGvPn4_/exec';
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var d = {
+        name: f.name.value.trim(), email: f.email.value.trim(), phone: f.phone.value.trim(),
+        note: f.note.value.trim(), property: 'partner', source: location.pathname
+      };
+      if (!d.email) return;
+      var btn = f.querySelector('button[type=submit]'), st = f.querySelector('.pf-status');
+      btn.disabled = true; st.textContent = 'Sending…';
+      function done() { f.innerHTML = '<strong>✓ Thank you — we\'ll be in touch within 2 business days.</strong>'; }
+      function fallback() {
+        var body = 'Name: ' + d.name + '\nEmail: ' + d.email + '\nPhone: ' + d.phone + '\nProperty location & size: ' + d.note;
+        location.href = 'mailto:' + TO + '?subject=' + encodeURIComponent('Partner enquiry - ' + d.name) + '&body=' + encodeURIComponent(body);
+        st.textContent = 'Please send the email that just opened, or write to ' + TO + '.';
+        btn.disabled = false;
+      }
+      fetch(LEADS_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) })
+        .then(done).catch(fallback);
+    });
+  })();
+  </script>
 </body>
 </html>

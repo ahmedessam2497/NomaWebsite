@@ -333,7 +333,7 @@
 
 /* ===== Waitlist modal (not-yet-open properties) ===== */
 (function () {
-  var ENDPOINT = '/api/waitlist';
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbzESMhQ1vNglbmAJ-1n6ceP4XBpuvlqz-XAkINKVxLD7nWz4gu6zBiscXG0MgGvPn4_/exec';  /* Google Apps Script → "NōMA Website Leads" sheet, Waitlist tab */
   var modal, form, statusEl, propInput;
 
   /* Opportunity summary shown in the modal for each not-yet-open property.
@@ -419,8 +419,8 @@
     if (!data.email) return;
     var btn = form.querySelector('.wl-submit'); btn.disabled = true;
     statusEl.className = 'wl-status'; statusEl.textContent = 'Sending…';
-    fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
-      .then(function (r) { return r.json().catch(function () { return { ok: r.ok }; }); })
+    fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) })
+      .then(function () { return { ok: true }; })
       .then(function (res) {
         if (res && res.ok) {
           statusEl.className = 'wl-status ok';
@@ -429,14 +429,14 @@
         } else {
           statusEl.className = 'wl-status err';
           statusEl.textContent = (res && res.configured === false)
-            ? 'Waitlist is not connected yet — please email hello@nomastays.com.'
-            : 'Something went wrong. Please try again, or email hello@nomastays.com.';
+            ? 'Waitlist is not connected yet — please email operations@noma-stays.com.'
+            : 'Something went wrong. Please try again, or email operations@noma-stays.com.';
           btn.disabled = false;
         }
       })
       .catch(function () {
         statusEl.className = 'wl-status err';
-        statusEl.textContent = 'Network error. Please email hello@nomastays.com.';
+        statusEl.textContent = 'Network error. Please email operations@noma-stays.com.';
         btn.disabled = false;
       });
   }

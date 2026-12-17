@@ -1,6 +1,15 @@
 {
   "redirects": [
-    { "source": "/beit.html", "destination": "/", "permanent": true },
-    { "source": "/beit", "destination": "/", "permanent": true }
-  ]
+    {
+      "source": "/beit.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/beit",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "cleanUrls": true
 }
